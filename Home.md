@@ -1,0 +1,16 @@
+## Supported File Formats
+
+### FASTA file formatting
+
+FASTA files need to be aligned, and the metadata line (after the ">") should be "|" delimited. The unique identifier for the sequence should be first. The metadata requires a date with precision down to the day. The date should be in the last position, and formatted YYYY-MM-DD.
+
+For example, if the sequence was has an id of "12345" and was taken July 13, 2024, and there is no other metadata, the line should read:
+>12345|2024-07-13
+
+### Metadata file formatting 
+Metadata can be uploaded in a .csv or .tsv file. It should have one header row with column names. After the header, there should be one row per sequence. There must be one column named "id", and it should contain the unique identifier for the sequence to match the first part of the fasta file metadata row.
+
+An example metadata file (compatible with Delphy's demo FASTA file) is available at: https://delphy.fathom.info/ma_sars_cov_2.csv 
+
+
+
