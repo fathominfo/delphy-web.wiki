@@ -10,7 +10,7 @@ For example, if the sequence was has an id of "12345" and was taken July 13, 202
 ### Metadata file formatting 
 Metadata can be uploaded in a .csv or .tsv file. It should have one header row with column names. After the header, there should be one row per sequence. There must be one column named "id", and it should contain the unique identifier for the sequence to match the first part of the fasta file metadata row.
 
-An example metadata file (compatible with Delphy's demo FASTA file) is available at: https://delphy.fathom.info/ma_sars_cov_2.csv 
+An example metadata file (compatible with Delphy's [demo FASTA file](https://delphy.fathom.info/ma_sars_cov_2.fasta)) is available at: https://delphy.fathom.info/ma_sars_cov_2.csv 
 
 
 
