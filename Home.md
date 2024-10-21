@@ -1,8 +1,8 @@
 ## Supported File Formats
 
-### FASTA file formatting
+### Sequence file formatting
 
-FASTA files need to be aligned, and the metadata line (after the ">") should be "|" delimited. The unique identifier for the sequence should be first. The metadata requires a date with precision down to the day. The date should be in the last position, and formatted YYYY-MM-DD.
+Delphy accepts FASTA and MAPLE files. They need to be aligned, and the metadata line (after the ">") should be "|" delimited. The unique identifier for the sequence should be first. The metadata requires a date with precision down to the day in YYYY-MM-DD format. The date should be in the last position.
 
 For example, if the sequence was has an id of "12345" and was taken July 13, 2024, and there is no other metadata, the line should read:
 >12345|2024-07-13
