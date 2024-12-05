@@ -11,9 +11,10 @@ As the run progresses, the quality of the tree eventually evens out. Delphy cont
 
 Put another way, the burn in period is the set of sampled trees from the very beginning of the run to the point where the quality levels out. We want to exclude the trees in the burn in period. 
 
-How can you tell when the burn in period ends? To answer that, Delphy collects statistics on the samples as the run progresses. They are displayed in a stack of charts on the right side of the page. By looking at them, you can see that there were dramatic changes early in the run, and they level out by the time a quarter of the run has passed:
+How can you tell when the burn in period ends? To answer that, Delphy collects statistics on the samples as the run progresses. They are displayed in a stack of charts on the right side of the page. By looking at them, you can see that there were dramatic changes early in the run, and they level out by the time a quarter of the run has passed. Here's an example:
+
 <img width="411" alt="Screen Shot 2024-12-05 at 10 48 51 AM" src="https://github.com/user-attachments/assets/38df87de-0bdc-4864-8376-f689026fce68">
 
 *An example of the traces taken from the sampled trees during a Delphy run.*
 
-We want to set the burn in period to end at the point where all those lines plateau. It's a judgement call as to when the precise point is. 
+We want to set the burn in period to end at the point where all those lines plateau. It's a judgement call as to when the precise point is. Delphy will make a good guess that's safe to use, but if you want to set it yourself, you can click on one of the histograms to set. 
