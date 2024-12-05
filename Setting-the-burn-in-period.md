@@ -1,4 +1,4 @@
-To understand the Burn in period, it's important to place it in the context of how Delphy works. This explanation is simplified for clarity. 
+To understand the "burn in" period, it's important to place it in the context of how Delphy works. This explanation is simplified for clarity. 
 
 The principle behind a Delphy run is that it takes a phylogenetic tree and then makes millions of little adjustments to it. These adjustments tend to be improvements, so the resulting tree gets better over time. Every once in a while, Delphy takes a snapshot of the tree. It then compares these snapshots looking for common traits, and from them shared characteristics it creates the Maximum Clade Credibility (MCC) tree. The MCC is basically a summary of all the sampled trees generated during the run. 
 
