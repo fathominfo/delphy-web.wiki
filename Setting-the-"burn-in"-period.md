@@ -17,4 +17,8 @@ How can you tell when the burn in period ends? To answer that, Delphy collects s
 
 *An example of the traces taken from the sampled trees during a Delphy run.*
 
-We want to set the burn in period to end at the point where all those lines plateau. It's a judgement call as to when the precise point is. Delphy will make a good guess that's safe to use, but if you want to set it yourself, you can click on one of the histograms to set. 
+We want to set the burn in period to end at the point where all those lines plateau. It's a judgement call as to when the precise point is. Delphy will make a good guess that's safe to use, but if you want to set it yourself, you can click on one of the histograms at the point where you want the burn in period to end. You can also rescale the charts to data that you are using by checking the "Hide burn in" option. In the example video below, you can see how setting the burn in period updates the MCC tree, and clicking the "Hide burn in" lets you see the detail in the series charts. 
+
+![delphy-burnin-241205](https://github.com/user-attachments/assets/ab98ebfe-1cd3-4c25-a1ae-8b2cfa5cf565)
+
+
