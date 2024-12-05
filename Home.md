@@ -1,16 +1,16 @@
-## Supported File Formats
+## Welcome to Delphy Web
 
-### Sequence file formatting
+[Delphy web](https://delphy.fathom.info) is a revolutionary tool for running Bayesian phylogenetics and analyzing the results. It is built upon the [Delphy core](https://github.com/broadinstitute/delphy), developed by Patrick Varilly of [The Broad Institute, Inc](https://www.broadinstitute.org/). 
 
-Delphy accepts FASTA and MAPLE files. They need to be aligned, and the metadata line (after the ">") should be "|" delimited. The unique identifier for the sequence should be first. The metadata requires a date with precision down to the day in YYYY-MM-DD format. The date should be in the last position.
+Delphy web removes many barriers to entry for phylogenetics. Other tools require software installation and run jobs over the course of hours or days, and often require additional software to analyze the results. Delphy merely requires opening your sequencing file in a web page and hitting a button. After a few minutes, you can investigate the results by navigating the phylogeny of a summary tree, exploring and comparing mutations, and layering in metadata — all within the web interface. And although it is a web-based tool, data processed through Delphy Web remains within the local browser at all times and is never uploaded to the server. Data remains within the control of users and their institutions. This design provides users with a way to quickly view and explore the output of a Delphy run while still remaining compatible with most system and administrative requirements.
 
-For example, if the sequence was has an id of "12345" and was taken July 13, 2024, and there is no other metadata, the line should read:
->12345|2024-07-13
-
-### Metadata file formatting 
-Metadata can be uploaded in a .csv or .tsv file. It should have one header row with column names. After the header, there should be one row per sequence. There must be one column named "id", and it should contain the unique identifier for the sequence to match the first part of the fasta file metadata row.
-
-An example metadata file (compatible with Delphy's [demo FASTA file](https://delphy.fathom.info/ma_sars_cov_2.fasta)) is available at: https://delphy.fathom.info/ma_sars_cov_2.csv 
+Delphy web can also be downloaded and run locally. If you have python installed on your computer, you can download one of the `standalone` zip files from the [releases page](https://github.com/fathominfo/delphy-web/releases/). If you are comfortable with web development with Node.js and Vite, feel free to follow the instructions in the `INSTALL.md` file.
 
 
+References
+----------
+
+* [Whitepaper with overview of key ideas and accuracy+speed benchmarks](https://github.com/broadinstitute/delphy/blob/main/delphywp.pdf)
+
+* _TO COME_: Preprint with full details and benchmarking
 
