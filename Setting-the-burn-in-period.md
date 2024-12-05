@@ -2,7 +2,7 @@ To understand the "burn in" period, it's important to place it in the context of
 
 The principle behind a Delphy run is that it takes a phylogenetic tree and then makes millions of little adjustments to it. These adjustments tend to be improvements, so the resulting tree gets better over time. Every once in a while, Delphy takes a snapshot of the tree. It then compares these snapshots looking for common traits, and from them shared characteristics it creates the Maximum Clade Credibility (MCC) tree. The MCC is basically a summary of all the sampled trees generated during the run. 
 
-![delphy-treescrub-241205](https://github.com/user-attachments/assets/2f985ab4-8773-40be-b45d-d3465db212b1)
+![Video of the run screen from Delphy: onscreen are two phylogenetic trees, a blue one on the left and black on the right. The black one is larger and is labeled "Maximum Clade Credibility (MCC) Tree". Beneath the blue one is a slider. As the mouse is dragged along the slider, the blue tree is replaced by another tree of a different shape. These blue trees represent the samples taken during a Delphy run.](https://github.com/user-attachments/assets/2f985ab4-8773-40be-b45d-d3465db212b1)
 
 *scrubbing through the sampled trees in Delphy, next to the MCC summary tree*
 
@@ -19,6 +19,6 @@ How can you tell when the burn in period ends? To answer that, Delphy collects s
 
 We want to set the burn in period to end at the point where all those lines plateau. It's a judgement call as to when the precise point is. Delphy will make a good guess that's safe to use, but if you want to set it yourself, you can click on one of the histograms at the point where you want the burn in period to end. You can also rescale the charts to data that you are using by checking the "Hide burn in" option. In the example video below, you can see how setting the burn in period updates the MCC tree, and clicking the "Hide burn in" lets you see the detail in the series charts. 
 
-![delphy-burnin-241205](https://github.com/user-attachments/assets/ab98ebfe-1cd3-4c25-a1ae-8b2cfa5cf565)
+![Video of the run screen in Delphy: on the left side of the page are five time series, stacked vertically. As the user clicks on one chart, a gray vertical appears at that position, spanning from the top of the chart to the bottom. A similar line appears at the same position in all five charts. This sets the end of the burn in period. Above the charts is a checkbox labeled "Hide burn in". Upon checking that box, each time series is updated: the segment to the left of the burn in line are removed, and the remaining part of the series is rescaled to the height of the chart for better legibility.](https://github.com/user-attachments/assets/ab98ebfe-1cd3-4c25-a1ae-8b2cfa5cf565)
 
 
