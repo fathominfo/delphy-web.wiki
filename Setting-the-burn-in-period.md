@@ -13,7 +13,7 @@ Put another way, the burn in period is the set of sampled trees from the very be
 
 How can you tell when the burn in period ends? To answer that, Delphy collects statistics on the samples as the run progresses. They are displayed in a stack of charts on the right side of the page. By looking at them, you can see that there were dramatic changes early in the run, and they level out by the time a quarter of the run has passed. Here's an example:
 
-<img width="411" alt="Screen Shot 2024-12-05 at 10 48 51 AM" src="https://github.com/user-attachments/assets/38df87de-0bdc-4864-8376-f689026fce68">
+<img width="411" alt="Screen shot from the right side of the Delphy run screen: five charts each showing a time series in blue. The charts are labeled 'Number of Mutations', 'ln(Posterior)', 'Mutation Rate μ', 'Total Evolutionary time', and 'DoublingTime'. Each time series has a  steep incline or decline on far left side, after which it stays within a well-defined range." src="https://github.com/user-attachments/assets/38df87de-0bdc-4864-8376-f689026fce68">
 
 *An example of the traces taken from the sampled trees during a Delphy run.*
 
