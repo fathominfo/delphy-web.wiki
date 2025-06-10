@@ -1,4 +1,4 @@
-In addition to manually dragging and dropping files into the browser window, the Delphy home page has an option to read URLs with `.dphy`, `.fasta`, or `.maple` data directly into the Delphy app. Because of the security issues around cross-site connections, it's necessary to add special headers to your server configuration to make files available.
+In addition to manually dragging and dropping files into the browser window, the Delphy home page has an option to read URLs with `.dphy`, `.fasta`, or `.maple` data directly into the Delphy app. Because of the security issues associated with cross-site connections, it's necessary to add special headers to your server configuration to make files available.
 
 These are the three headers needed:
 
