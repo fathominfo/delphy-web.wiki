@@ -8,6 +8,6 @@ Access-Control-Allow-Methods: "*"
 Access-Control-Allow-Headers: "*"
 ```
 
-As long as your server has those headers on the files being sent, they should load properly from the https://delphy.fathom.info home page.
+As long as your server has those headers on the files being sent, they should load properly from the [delphy.fathom.info](https://delphy.fathom.info) home page.
 
 You can read more about these headers and how they work in [Mozilla's CORS documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS).
