@@ -3,7 +3,7 @@ In addition to manually dragging and dropping files into the browser window, the
 These are the three headers needed:
 
 ```
-Access-Control-Allow-Origin: https://delphy.fathom.info
+Access-Control-Allow-Origin: https://delphy.bio
 Access-Control-Allow-Methods: "*"
 Access-Control-Allow-Headers: "*"
 ```
