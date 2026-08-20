@@ -1,0 +1,6 @@
+Rather than using the version at `delphy.bio`', you might want to delphy from your own computer. This is simple, but you'll need [python](https://www.python.org/downloads/) or another webserver installed. 
+
+All the files you will need are readily available from the [delphy github releases page](https://github.com/fathominfo/delphy-web/releases/), which lists all the public releases of `delphy-web`. You probably want the most recent features, and that release will be at the top of the page. With each release there's a section called "Assets", and in there you will find a zip file named something like `delphy-<version number>-standalone.zip`. Here's it is at the time of this writing: 
+<img width="1190" height="936" alt="delphy-release-assets" src="https://github.com/user-attachments/assets/2aaf47ed-1f28-4792-b0c4-99d8115319cc" />
+
+Download this file and unzip it. In the resulting folder, you'll see all the documents you need to run delphy. If you have installed on your computer, delphy is a mere double-click away: on Windows, open `server.py`, and on Mac, open `server.tool`. This will start a simple python web server and open the Delphy page in a browser. If you are using another web server, this folder can be used as the document root (but you will probably want to get rid of the `server.py` and `server.tool` files).
