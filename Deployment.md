@@ -1,4 +1,4 @@
-Rather than using the version at `delphy.bio`', you might want to delphy from your own computer. This is simple, but you'll need [python](https://www.python.org/downloads/) or another webserver installed. 
+Rather than using the version at `delphy.bio`, you might want to delphy from your own computer. This is simple, but you'll need [python](https://www.python.org/downloads/) or another webserver installed. 
 
 All the files you will need are readily available from the [delphy github releases page](https://github.com/fathominfo/delphy-web/releases/), which lists all the public releases of `delphy-web`. You probably want the most recent features, and that release will be at the top of the page. With each release there's a section called "Assets", and in there you will find a zip file named something like `delphy-<version number>-standalone.zip`. Here's it is at the time of this writing: 
 <img width="1190" height="936" alt="delphy-release-assets" src="https://github.com/user-attachments/assets/2aaf47ed-1f28-4792-b0c4-99d8115319cc" />
