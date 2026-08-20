@@ -12,5 +12,6 @@ Cross-Origin-Embedder-Policy   require-corp
 ```
 These are necessary for running the multi-threaded web assembly code. Without it, when you run delphy, you will get an error like: 
 ```
-Could not initialize delphy. Please check your network connection and try again. If you continue to have trouble, please let us know at delphy@fathom.info.
+Could not initialize delphy. Please check your network connection and try again. 
+If you continue to have trouble, please let us know at delphy@fathom.info.
 ```
